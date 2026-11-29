@@ -260,3 +260,24 @@ The project was tested on a Windows 11 environment.
 
 - Packet capturing requires appropriate permissions and Npcap.
 - The Python rule engine
+- The Python rule engine evaluates packet information but does not directly drop packets.
+- Actual outbound traffic blocking is enforced through Windows Defender Firewall.
+- The current implementation supports predefined rules rather than advanced dynamic filtering.
+
+## 12. Future Scope
+
+- Add a graphical user interface.
+- Support dynamic IP blocking.
+- Add configurable firewall rules.
+- Implement advanced packet filtering.
+- Add alert notifications for suspicious traffic.
+- Generate graphical network activity reports.
+- Improve traffic analysis and security monitoring.
+
+## 13. Conclusion
+
+The Personal Firewall Using Python project demonstrates fundamental concepts of firewall operation, network packet analysis, and traffic monitoring.
+
+By combining Scapy, Python-based rule evaluation, CSV logging, and Windows Defender Firewall integration, the project provides practical experience in cybersecurity and network security.
+
+It serves as a foundation for learning advanced firewall development, intrusion detection, and network security monitoring.
